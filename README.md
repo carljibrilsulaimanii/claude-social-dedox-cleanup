@@ -47,6 +47,20 @@ they're fixed signed out is the work this skill organizes.
 Recipes cover GitHub, X, Medium, SlideShare, Salesforce Trailblazer, Linktree, Bluesky,
 Crunchbase, Facebook, Instagram, TikTok, YouTube, Wikipedia and Google.
 
+## Not a background check
+
+The skill only runs when it has **both** sides, from the person themselves (or from
+someone they asked to do it for them):
+
+- their **name** with at least one professional profile, resume or website, **and**
+- their **personal handles**, listed.
+
+It connects dots the person already handed over and never goes looking for new ones.
+Given only a name or LinkedIn, it refuses: that would be a background check. Given only a
+handle, it refuses: that would be unmasking someone. It checks only the accounts on the
+intake list, never searches for accounts it wasn't given, and no stated reason overrides
+this.
+
 ## What it won't do
 
 - Type your passwords or codes, or get past CAPTCHAs. You sign in; it waits.

@@ -101,6 +101,11 @@ function Test-Page($Url) {
 
 ## Search engines
 
+These searches test whether the **listed** handles can be reached from the name. They
+are not a hunt for other accounts: report only whether a listed handle or listed page
+appears. If a result looks like an unlisted account of theirs, say only that and ask the
+subject; don't open or follow it (SKILL.md rule 0).
+
 Run these as web searches (and once in a private browser window, since results differ):
 
 - `"<NAME>" <handle>` for each handle

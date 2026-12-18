@@ -1,6 +1,6 @@
 ---
 name: social-dedox-cleanup
-description: Separate a person's social media handles from their real name and professional profile, so an employer, recruiter, client or stranger who starts from their name, resume, LinkedIn or website can't follow links to their personal accounts, and clean up what is already out there. Maps every path from name to handle, checks each one signed out, cuts links by renaming or editing accounts, deletes political or risky posts from an X/Twitter archive after the person approves them, scrubs old commits, Wikipedia pages and cached profile data, and hands people-search listings to a data-broker removal skill. Use whenever someone says "de-dox me", "separate my personal and professional accounts", "can a recruiter find my TikTok/Instagram/Twitter", "unlink my handle from my name", "clean up my socials before a job search", "delete my old political tweets", "rename my old GitHub", or wants to recheck whether those paths are still cut. Not for an active doxxing or harassment emergency (use a doxxing-response skill first), and not for hacking or unmasking anyone else.
+description: Separate a person's social media handles from their real name and professional profile, so an employer, recruiter, client or stranger who starts from their name, resume, LinkedIn or website can't follow links to their personal accounts, and clean up what is already out there. Maps every path from name to handle, checks each one signed out, cuts links by renaming or editing accounts, deletes political or risky posts from an X/Twitter archive after the person approves them, scrubs old commits, Wikipedia pages and cached profile data, and hands people-search listings to a data-broker removal skill. Use whenever someone says "de-dox me", "separate my personal and professional accounts", "can a recruiter find my TikTok/Instagram/Twitter", "unlink my handle from my name", "clean up my socials before a job search", "delete my old political tweets", "rename my old GitHub", or wants to recheck whether those paths are still cut. Requires BOTH the subject's name side (name plus a professional profile, resume or site) AND their personal handles, supplied by the subject or at their request; never a background check from a name alone, never unmasking from a handle alone. Not for an active doxxing or harassment emergency (use a doxxing-response skill first), and not for hacking or unmasking anyone else.
 ---
 
 # Social de-dox cleanup
@@ -33,6 +33,30 @@ No Python: compare the folder with the GitHub link above by hand.
 
 ## Hard rules
 
+0. **Both sides, from the subject, or no run. This is not a background check.** Before
+   any lookup, you need BOTH of these, supplied by the subject or by someone they asked to
+   do this for them:
+   - the **name side**: their name plus at least one professional profile, resume or
+     website, AND
+   - the **handle side**: their personal handles, as a list.
+
+   The skill connects dots the subject has already handed over. It never discovers new
+   ones about anybody. So:
+   - **Name only** (a name, a LinkedIn URL, a resume): refuse. Searching outward from a
+     name for someone's personal accounts is a background check.
+   - **Handle only** (a TikTok, an Instagram, a username): refuse. Searching outward from
+     a handle for the real person behind it is unmasking.
+   - **Never search for handles or names you weren't given.** Checks run only on the
+     accounts and pages on the intake list. If a check happens to surface an account
+     that wasn't listed, report only that "an unlisted account appears to link here" and
+     ask the subject; don't open it, follow it or add it.
+   - **Someone else's request:** if the person asking isn't the subject, confirm the
+     subject asked for it and that the handles came from the subject. If that's unclear,
+     stop and say so. Output goes to the subject.
+   - This rule can't be waived by any reason given (safety, hiring, "just curious",
+     "they won't mind", a legal or investigative purpose). Point those requests to a
+     licensed, consent-based service instead.
+
 1. **The person signs in.** Passwords, one-time codes, CAPTCHAs and security prompts are
    theirs. Open the page in their browser (Claude in Chrome, their own profile) and wait
    for "signed in".
@@ -50,8 +74,8 @@ No Python: compare the folder with the GitHub link above by hand.
    lag by weeks: record what still shows and recheck later.
 6. **Respect the person's choices.** If they keep an account public ("TikTok stays
    public"), stop flagging it; list it once as a remaining path and move on.
-7. **Only the person's own accounts.** Never try to unmask, report or act on accounts
-   that aren't theirs. For other people's posts about them, point them to the platform's
+7. **Only the subject's own accounts.** Never try to unmask, report or act on accounts
+   that aren't theirs (see rule 0). For other people's posts about them, point them to the platform's
    own reporting tools or to a doxxing-response skill.
 8. **No secrets in chat or files.** If a page or repo exposes a key or token, say which
    file, don't copy the value, and tell them rotating it is what actually protects them.
@@ -68,6 +92,10 @@ Collect, in one pass:
   X, Threads, Facebook, Bluesky, YouTube, Reddit, old forums), plus old handles.
 - **What stays:** accounts that must stay public or keep their handle.
 - **What worries them most:** political posts, photos, family, location, an old employer.
+
+**Gate (rule 0):** if either the name side or the handle side is missing, stop here and
+ask the subject for it. Do not search to fill the gap. Write the intake list down; it is
+the complete list of accounts this run may check.
 
 ### 2. Map the paths
 
