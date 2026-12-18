@@ -123,7 +123,19 @@ both ways:
    Results that might be an unlisted account of the subject's get reported as "ask the
    subject" only (rule 0); don't open them.
 4. The name together with each listed handle, and each handle on its own.
-5. Photo comparison across the two sides.
+5. Photo comparison across the two sides, plus a reverse image search (Google Lens,
+   including its "Exact matches" view) on the professional headshot. Report only whether
+   a listed account or the other side's photo comes up.
+6. People-search presence: whether the main sites (FastPeopleSearch, TruePeopleSearch,
+   Whitepages, Spokeo, ThatsThem, Radaris) hold a record for the name in the subject's
+   city. Record the site names only; never copy addresses, phones, ages or relatives into
+   the report. Removal goes to a data-broker removal skill with the subject's consent.
+
+A name plus a LinkedIn (or other professional page) plus the personal handles meets the
+rule 0 gate; run all six checks. An account that turns up but isn't on the list
+(a Facebook comment under the name, say) is reported as "ask the subject", never opened
+or matched to them, even when the requester asks; once the subject adds it to the list,
+check it fully.
 
 Run the checks signed out. `references/checks.md` has ready commands. Present the result
 as a visual map plus a checklist (an artifact page works well: one node per page, green
