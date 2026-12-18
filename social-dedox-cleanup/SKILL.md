@@ -112,6 +112,19 @@ both ways:
 - **Third parties:** Wikipedia drafts or user pages, news articles, people-search sites,
   old forum signatures.
 
+**Minimum checks, every run (none optional):**
+1. Each name-side page on the intake list, signed out.
+2. Each listed handle's profile: bio, display name, link, photo, public or private.
+3. **Google the name on its own**, in Google itself (not only a generic search tool):
+   the bare name, the name with city, and the name with employer or credential. Read the
+   first two pages of each. Sort every result into: the subject's own pages, a listed
+   handle, a data broker or contact-data site (RocketReach, ZoomInfo, Whitepages and the
+   like), public comments or posts under the name, and other people with the same name.
+   Results that might be an unlisted account of the subject's get reported as "ask the
+   subject" only (rule 0); don't open them.
+4. The name together with each listed handle, and each handle on its own.
+5. Photo comparison across the two sides.
+
 Run the checks signed out. `references/checks.md` has ready commands. Present the result
 as a visual map plus a checklist (an artifact page works well: one node per page, green
 for cut, amber for open, a tick box per fix), and keep the ticks there as work happens.
