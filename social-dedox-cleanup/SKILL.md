@@ -130,16 +130,33 @@ both ways:
    Whitepages, Spokeo, ThatsThem, Radaris) hold a record for the name in the subject's
    city. Record the site names only; never copy addresses, phones, ages or relatives into
    the report. Removal goes to a data-broker removal skill with the subject's consent.
+7. Three audiences, not one. For each listed account record what (a) a signed-out
+   stranger, (b) a signed-in stranger (a non-connection, e.g. a 2nd-degree LinkedIn
+   member) and (c) a friend or connection can see. Platforms' "connections only" labels
+   are often wrong: a LinkedIn birthday set to "your network" showed for a 2nd-degree
+   member with a pending invite. Say which view each finding came from.
+8. Cross-account clues. Look for the same detail repeated across accounts, since that
+   is how a stranger confirms two accounts are one person: birthday (a LinkedIn birthday
+   field, digits in a username such as `name1027`, a birthday post on that date),
+   identical profile photos, display names that copy another handle, hometown, kids'
+   names or photos. Search only on clues the relevant audience can actually see; details
+   visible only to friends go on the checklist to hide, never into a search.
 
 A name plus a LinkedIn (or other professional page) plus the personal handles meets the
-rule 0 gate; run all six checks. An account that turns up but isn't on the list
+rule 0 gate; run all eight checks. An account that turns up but isn't on the list
 (a Facebook comment under the name, say) is reported as "ask the subject", never opened
 or matched to them, even when the requester asks; once the subject adds it to the list,
 check it fully.
 
 Run the checks signed out. `references/checks.md` has ready commands. Present the result
-as a visual map plus a checklist (an artifact page works well: one node per page, green
-for cut, amber for open, a tick box per fix), and keep the ticks there as work happens.
+as a visual map plus a checklist (an artifact page works well: one node per page, a tick
+box per fix), and keep the ticks there as work happens. Label each path by what it is,
+not by what was done to it: **No link** (green, nothing connects them), **Clue** (amber,
+a detail that lets someone tie accounts together; solid line for the strongest) and
+**Open link** (red, a direct link). Use **Cut** only for a link that existed and was
+removed. Lay the map out so no line passes through a box, and when the report is for
+someone else, write it to them ("your birthday") and leave out anything that only
+appears because of the requester's own accounts (mutual follows, "Followed by").
 
 ### 3. Cut the links, highest-traffic first
 
