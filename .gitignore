@@ -1,0 +1,9 @@
+# Personal data never goes in this repo
+*.zip
+tweets.js
+data.json
+delete-list.json
+deleted-log.tsv
+*.log
+*.tmp
+__pycache__/
